@@ -1,6 +1,7 @@
 Welcome to the FLINT wiki!
 
 Things to do
+ + Choice of different step-error and step-size computation formulae  
  + Ability to modify solution from the user-provided event functions
  + Compare the performance of matmul, gemm, and do loops for computation of ERK stages
  + Implement hand-optimized step-integration routines for Verner98R/Verner65E also.

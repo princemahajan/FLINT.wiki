@@ -1,7 +1,6 @@
 Welcome to the FLINT wiki!
 
 Things to do
- + Add exception strings corresponding to each defined error enum and return them in Info method
  + Choice of fixed-step size if user does not want adaptive step-size
  + Check support for discontinuous events like a step function
  + Ability to modify solution from the user-provided event functions

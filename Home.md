@@ -4,7 +4,6 @@ Things to do
  + Choice of fixed-step size if user does not want adaptive step-size
  + Check support for discontinuous events like a step function
  + Ability to modify solution from the user-provided event functions
- + Different event modes: all events enabled, all events disabled, event function is called after every successful step
  + Choice of different step-error and step-size computation formulae  
  + Compare the performance of matmul, gemm, and do loops for computation of ERK stages
  + Implement hand-optimized step-integration routines for Verner98R/Verner65E also.

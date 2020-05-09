@@ -6,6 +6,7 @@ Things to do
  + Ability to modify solution from the user-provided event functions
  + Ability to restart integration after encountering a discontinuity in the differential equations
  + Ability to detect events beyond which the first-order derivatives cannot be conveniently evaluated
+ + Ability to specify event step size for each event separately
  + Option to set event root-finding tolerance for each event separately
  + Choice of different step-error and step-size computation formulae  
  + Compare the performance of matmul, gemm, and do loops for computation of ERK stages

@@ -4,6 +4,9 @@ Things to do
  + Choice of fixed-step size if user does not want adaptive step-size
  + Check support for discontinuous events like a step function
  + Ability to modify solution from the user-provided event functions
+ + Ability to restart integration after encountering a discontinuity in the differential equations
+ + Ability to detect events beyond which the first-order derivatives cannot be conveniently evaluated
+ + Option to set event root-finding tolerance for each event separately
  + Choice of different step-error and step-size computation formulae  
  + Compare the performance of matmul, gemm, and do loops for computation of ERK stages
  + Implement hand-optimized step-integration routines for Verner98R/Verner65E also.

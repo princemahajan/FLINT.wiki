@@ -9,6 +9,7 @@ Things to do
  + Ability to specify event step size for each event separately
  + Option to set event root-finding tolerance for each event separately
  + Option to return a refined bracket for event for use in integration through discontinuity, event state at the beginning or end of the step  
+ + Test examples from https://reference.wolfram.com/language/tutorial/NDSolveWhenEvents.html
  + Choice of different step-error and step-size computation formulae  
  + Compare the performance of matmul, gemm, and do loops for computation of ERK stages
  + Implement hand-optimized step-integration routines for Verner98R/Verner65E also.

@@ -3,8 +3,8 @@ Welcome to the FLINT wiki!
 Things to do
  + Choice of fixed-step size if user does not want adaptive step-size
  + Check support for discontinuous events like a step function
- + Ability to modify solution from the user-provided event functions
- + Ability to restart integration after encountering a discontinuity in the differential equations
+ + EventAction: Ability to modify solution from the user-provided event functions
+ + EventAction: Ability to restart integration after encountering a discontinuity in the differential equations and aility to cross the discontinuity before restarting
  + Ability to detect events beyond which the first-order derivatives cannot be conveniently evaluated
  + Ability to specify event step size for each event separately
  + Option to set event root-finding tolerance for each event separately

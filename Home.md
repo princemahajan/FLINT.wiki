@@ -1,6 +1,7 @@
 Welcome to the FLINT wiki!
 
 Things to do
+ + Pairwise summation option?
  + Remove the requirement to define the Event Function by the user even when events are not used
  + Option to integrate the event function (provided by the user) to more efficiently locate the events. See L. F. Shampine, I. Gladwell, and R. W. Brankin, “Reliable Solution of Special Event Location Problems for ODEs,” ACM Transactions on Mathematical Software, Vol. 17, March 1991, pp. 11–25.
  + EventAction: Ability to restart integration after encountering a discontinuity in the differential equations and aility to cross the discontinuity before restarting
